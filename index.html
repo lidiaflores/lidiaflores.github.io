@@ -297,6 +297,19 @@
     }
 
 
+    .project-tag { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .project-tag span {
+      font-size: 11.5px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #023054;
+      background: #e8eff6;
+      border-radius: 20px;
+      padding: 2px 9px;
+    }
+    .project-tag + .press-title { margin-top: 8px; }
+    .projects-grid .project-desc { margin-top: 4px; font-size: 14.5px; line-height: 1.55; }
+
     .static-card { cursor: default; }
     .static-card:hover .press-thumb {
       transform: none;
@@ -496,19 +509,18 @@
     <h2 class="section-label" id="projects-heading">Projects</h2>
     <ul class="press-grid projects-grid">
       <li>
-        <a class="press-card" href="https://github.com/lidiaflores/classify-diagnosis" target="_blank" rel="noopener">
+        <div class="press-card static-card">
           <div class="press-thumb">
-            <img src="project-1.jpg" alt="Disease Classification by Symptom" loading="lazy"
+            <img src="trust-project-image.png" alt="Project 5" loading="lazy"
                  onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
-            <span class="thumb-fallback">Disease Classification from Patient-Reported Symptoms</span>
-            <span class="press-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/></svg></span>
+            <span class="thumb-fallback">Trust in AI Chatbots for Chronic Health Management</span>
           </div>
-          <p class="press-title">Disease Classification from Patient-Reported Symptoms</p>
-          <p class="project-desc">Built and evaluated machine learning models that predict diagnoses from patients&rsquo; own symptom descriptions, using text embeddings. Validated with k-fold cross-validation and included probability calibration.</p>     
-        </a>
+          <p class="project-tag"><span>Human-AI interaction</span><span>Mixed methods</span></p>
+          <p class="press-title">Trust in AI Chatbots for Chronic Health Management</p>
+          <p class="project-desc">Led and designed a mixed-methods study combining interviews (N = 20) and an experimental survey (N = 200) to find which AI chatbot response features increase patient trust and willingness to follow health advice.</p>        
+        </div>
       </li>
 
-   
       <li>
         <div class="press-card static-card">
           <div class="press-thumb">
@@ -516,13 +528,13 @@
                  onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
             <span class="thumb-fallback">Evaluating LLMs for Emergency Department Triaging</span>
           </div>
+          <p class="project-tag"><span>Zero-shot LLM evaluation</span></p>
           <p class="press-title">Evaluating LLMs for Emergency Department Triaging</p>
-          <p class="project-desc">Evaluated the performance of multiple large language models in predicting emergency department triaging scores. Examined performance with real-world patient vitals collected at intake. Poster presentation at AMIA 2026.</p>
+          <p class="project-desc">Led the evaluation of multiple large language models in predicting emergency department triaging scores. Examined performance with real-world patient vitals collected at intake. Poster presentation at AMIA 2026.</p>
     
         </div>
       </li>
 
-      
       <li>
         <div class="press-card static-card">
           <div class="press-thumb">
@@ -530,12 +542,12 @@
                  onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
             <span class="thumb-fallback">Red Teaming Ambient AI (Abridge) in Clinical Encounters</span>
           </div>
+          <p class="project-tag"><span>Stress testing</span><span>Speech recognition</span></p>
           <p class="press-title">Red Teaming Ambient AI (Abridge) in Clinical Encounters</p>
           <p class="project-desc">Stress tested Ambient AI within high-stakes clinical encounters in Spanish language scenarios.</p>
   
         </div>
       </li>
-
 
       <li>
         <div class="press-card static-card">
@@ -544,8 +556,9 @@
                  onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
             <span class="thumb-fallback">AI Sepsis Tool in Emergency Room Workflows</span>
           </div>
+          <p class="project-tag"><span>Implementation science</span><span>Qualitative research</span></p>
           <p class="press-title">AI Sepsis Tool in Emergency Room Workflows</p>
-          <p class="project-desc">Qualitative assessment of how to best integrate an AI sepsis tool in emergency room workflows across UCSD, UCI, and UCLA Hospitals. Worked with clinicians and stakeholders across campuses to understand barriers to implementation and how to best integrate clinician feedback.</p>
+          <p class="project-desc">Qualitative assessment of how to best integrate an AI sepsis tool in emergency room workflows across UCSD, UCI, and UCLA Hospitals. Led interviews with clinicians, nurses, and executive leadership across campuses to understand barriers to implementation and how to best integrate clinician feedback.</p>
   
         </div>
       </li>
@@ -553,28 +566,43 @@
       <li>
         <div class="press-card static-card">
           <div class="press-thumb">
-            <img src="trust-project-image.png" alt="Project 5" loading="lazy"
-                 onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
-            <span class="thumb-fallback">Trust in AI Chatbots for Chronic Health Management</span>
-          </div>
-          <p class="press-title">Trust in AI Chatbots for Chronic Health Management</p>
-          <p class="project-desc">Designed and ran a mixed-methods study combining interviews (N = 20) and an experimental survey (N = 200) to find which AI chatbot response features increase patient trust and willingness to follow health advice.</p>        
-      </li>
-
-   
-      <li>
-        <div class="press-card static-card">
-          <div class="press-thumb">
             <img src="mychart-image.png" alt="Project 6" loading="lazy"
                  onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
             <span class="thumb-fallback">Examining the Use of AI-assisted Electronic Health Messages</span>
           </div>
+          <p class="project-tag"><span>Implementation science</span><span>Pilot evaluation</span><span>In progress</span></p>
           <p class="press-title">Examining the Use of AI-assisted Electronic Health Messages</p>
           <p class="project-desc">Examined patients perspectives on their providers use of AI to assist with drafting messages. Part of a larger pilot program being rolled out at UCI Health.</p>
         </div>
       </li>
 
+      <li>
+        <div class="press-card static-card">
+          <div class="press-thumb">
+            <img src="finetune-project-image.svg" alt="Diagram of question-answer pairs used to fine-tune a model, lowering reading grade from 10.6 to 8.4" loading="lazy"
+                 onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
+            <span class="thumb-fallback">Fine-Tuning a Small LLM for Patient Health Questions</span>
+          </div>
+          <p class="project-tag"><span>Post-training</span><span>LoRA fine-tuning</span></p>
+          <p class="press-title">Fine-Tuning a Small LLM for Patient Health Questions</p>
+          <p class="project-desc">Fine-tuned Qwen2.5-1.5B with LoRA on 2,394 NIH and CDC question-answer pairs and tested it on conditions held out of training. Reading level fell from grade 10.6 to 8.4, with no clear change in fact coverage, scored with a natural language inference model.</p>
+        </div>
+      </li>
 
+      <li>
+        <a class="press-card" href="https://github.com/lidiaflores/classify-diagnosis" target="_blank" rel="noopener">
+          <div class="press-thumb">
+            <img src="project-1.jpg" alt="Disease Classification by Symptom" loading="lazy"
+                 onerror="this.style.display='none'; this.parentElement.classList.add('no-img');">
+            <span class="thumb-fallback">Disease Classification from Patient-Reported Symptoms</span>
+            <span class="press-open" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7z"/></svg></span>
+          </div>
+          <p class="project-tag"><span>Machine learning</span><span>Supervised classification</span></p>
+          <p class="press-title">Disease Classification from Patient-Reported Symptoms</p>
+          <p class="project-desc">Built and evaluated machine learning models that predict diagnoses from patients&rsquo; own symptom descriptions, using text embeddings. Validated with k-fold cross-validation and included probability calibration.</p>     
+        </a>
+      </li>
+    </ul>
   </section>
   <section class="section" aria-labelledby="service-heading">
     <h2 class="section-label" id="service-heading">Service &amp; Leadership</h2>
